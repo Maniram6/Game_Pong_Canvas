@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TimePass Game</title>
+
+    <link rel="stylesheet" href="P11.css" />
+  </head>
+  <body>
+    <canvas> </canvas>
+
+    <div id="GameStyle">
+      <label>Select Game Style : </label><br />
+      <select id="SelectOptions" name="Game Styles" onchange="Handler()">
+        <option id="Time" value="time">Set Duration of Game</option>
+
+        <option id="Target" value="score">Set Target to win</option>
+      </select>
+      <br /><br />
+      <input
+        id="ForTime"
+        type="number"
+        min="29"
+        placeholder="Time in seconds(from 29sec)"
+        required
+      />
+      <input
+        id="ForTarget"
+        type="number"
+        min="0"
+        placeholder="Score to win"
+        required
+      />
+      <br /><br />
+      <button onclick="GameOn()">Play</button>
+    </div>
+    <script src="P11.js"></script>
+  </body>
+</html>

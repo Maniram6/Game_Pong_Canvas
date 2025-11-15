@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+canvas {
+  background-color: black;
+  border: 1px solid white;
+}
+label {
+  color: whitesmoke;
+}
+#GameStyle {
+  visibility: hidden;
+  background-color: darkcyan;
+  font-size: xx-large;
+  font-weight: bold;
+  margin: 200px auto auto 375px;
+  position: absolute;
+}
+select {
+  background: white;
+  font-size: x-large;
+  margin-left: 250px;
+}
+
+#ForTime {
+  background: white;
+
+  font-size: large;
+
+  margin-left: 70px;
+  visibility: hidden;
+}
+#ForTarget {
+  background: white;
+
+  font-size: large;
+
+  margin-left: 10px;
+  visibility: hidden;
+}
+button {
+  background-color: blanchedalmond;
+
+  margin-left: 230px;
+  width: 100px;
+  height: 80px;
+  border-radius: 50%;
+  font-size: xx-large;
+}
